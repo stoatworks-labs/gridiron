@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Preset name="Perspective Scroll" uniqueId="GR01" className="SW Gridiron">
+  <versionInfo name="Resolume Arena" majorVersion="7" minorVersion="29" microVersion="0" revision="33052"/>
+  <VideoSource storage="0" name="VideoSource" type="GeneratorVideoSource">
+    <RenderPass name="SW Gridiron" type="FFGLGenerator" uniqueTypeId="GR01" uniqueId="8370103544719" baseType="Generator">
+      <Params name="Params">
+        <ParamRange name="Columns" T="DOUBLE" default="6" value="6">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Rows" T="DOUBLE" default="4" value="4">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamChoice name="Fit" T="FLOAT" default="0" value="0" storeChoices="0"/>
+        <ParamRange name="Cell Padding" T="DOUBLE" default="0.11999999731779099" value="0.11999999731779099">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <Param name="Show Grid" T="BOOL" default="0" value="0"/>
+        <ParamRange name="Grid Width" T="DOUBLE" default="0.10000000149011612" value="0.10000000149011612">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <Param name="Vary Neighbours" T="BOOL" default="1" value="1"/>
+        <Param name="Respect Aspect" T="BOOL" default="1" value="1"/>
+        <Param name="Equal Airtime" T="BOOL" default="1" value="1"/>
+        <ParamChoice name="Hero Block" T="FLOAT" default="0" value="0" storeChoices="0"/>
+        <ParamRange name="Hero Columns" T="DOUBLE" default="2" value="2">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Hero Rows" T="DOUBLE" default="1" value="1">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamChoice name="Mode" T="FLOAT" default="0" value="0" storeChoices="0"/>
+        <ParamRange name="Speed" T="DOUBLE" default="0.5" value="0.5">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Scroll X" T="DOUBLE" default="0.5" value="0.6">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Scroll Y" T="DOUBLE" default="0.5" value="0.5">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Grid Rotation" T="DOUBLE" default="0.5" value="0.5">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamChoice name="Logo Walk" T="FLOAT" default="0" value="0" storeChoices="0"/>
+        <ParamRange name="Walk Rate" T="DOUBLE" default="0.25" value="0.25">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Twinkle" T="DOUBLE" default="0" value="0">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Fade" T="DOUBLE" default="0" value="0">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamChoice name="Projection" T="FLOAT" default="0" value="1" storeChoices="0"/>
+        <ParamRange name="Field of View" T="DOUBLE" default="0.4000000059604645" value="0.5">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Camera Yaw" T="DOUBLE" default="0.5600000023841858" value="0.62">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Camera Pitch" T="DOUBLE" default="0.5600000023841858" value="0.5600000023841858">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamChoice name="Edge Treatment" T="FLOAT" default="0" value="0" storeChoices="0"/>
+        <ParamChoice name="Edge Applies To" T="FLOAT" default="0" value="0" storeChoices="0"/>
+        <ParamRange name="Edge Amount" T="DOUBLE" default="1" value="1">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamRange name="Edge Threshold" T="DOUBLE" default="0.3499999940395355" value="0.3499999940395355">
+          <PhaseSourceStatic name="PhaseSourceStatic"/>
+        </ParamRange>
+        <ParamChoice name="Cell Fill" T="FLOAT" default="0" value="0" storeChoices="0"/>
+      </Params>
+      <FFGLPlugin name="FFGLPlugin" uniqueId="GR01"/>
+    </RenderPass>
+  </VideoSource>
+</Preset>

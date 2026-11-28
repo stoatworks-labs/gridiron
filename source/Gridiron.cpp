@@ -1,4 +1,5 @@
 #include "Gridiron.h"
+#include "ArenaPresets.h"
 
 #include <algorithm>
 #include <cmath>
@@ -190,6 +191,11 @@ GridironPlugin::GridironPlugin()
 	mParams[ PT_CAM_PITCH ]      = 0.56f;
 	mParams[ PT_EDGE_AMOUNT ]    = 1.0f;
 	mParams[ PT_EDGE_THRESHOLD ] = 0.35f;
+
+	// Resolume's own preset menu. The constructor and not InitGL: the SDK
+	// builds a prototype instance when the plugin loads, before Arena lists
+	// its presets, so they are there on the very first launch.
+	stoatworks::arena_presets::installBundled( &gridiron::diag::info );
 }
 
 FFResult GridironPlugin::InitGL( const FFGLViewportStruct* vp )

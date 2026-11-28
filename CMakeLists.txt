@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.15)
 
 project(Gridiron
-    VERSION 0.2.4
+    VERSION 0.2.5
     LANGUAGES CXX
 )
 
@@ -94,12 +94,21 @@ add_library(gridiron_core OBJECT
     source/Render.cpp
     source/Gridiron.h
     source/Gridiron.cpp
+    source/ArenaPresets.h
+    source/ArenaPresets.cpp
 )
 
 target_include_directories(gridiron_core PUBLIC source external/stb external/nanosvg)
 target_link_libraries(gridiron_core PUBLIC ffgl::sdk)
 target_compile_definitions(gridiron_core PUBLIC GRIDIRON_VERSION="${PROJECT_VERSION}")
 set_target_properties(gridiron_core PROPERTIES POSITION_INDEPENDENT_CODE ON)
+
+# Arena-native presets (presets/arena/**.xml, built by arena_presets.py),
+# written into Resolume's preset folder on first load under a ledger keyed by
+# GR01. See source/ArenaPresets.h.
+# Anywhere but Resolume it writes nothing.
+include(cmake/ArenaPresets.cmake)
+arena_presets_embed(gridiron_core "${CMAKE_CURRENT_SOURCE_DIR}/presets/arena" GR01)
 
 # std::filesystem needs an explicit link on older GCC. Harmless where it does not.
 if(NOT APPLE AND NOT MSVC)

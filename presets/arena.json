@@ -1,0 +1,82 @@
+{
+  "SW Gridiron": {
+    "kind": "source",
+    "uid": "GR01",
+    "keep": [
+      "Logos",
+      "Hero Logo",
+      "Seed",
+      "Grid Red",
+      "Grid Green",
+      "Grid Blue",
+      "Fill Red",
+      "Fill Green",
+      "Fill Blue"
+    ],
+    "presets": [
+      {
+        "name": "Slot Machine",
+        "params": {
+          "Mode": "Slot Machine",
+          "Speed": 0.5
+        }
+      },
+      {
+        "name": "Rubik Cube",
+        "params": {
+          "Mode": "Rubik",
+          "Projection": "Perspective",
+          "Camera Yaw": 0.62,
+          "Camera Pitch": 0.62
+        }
+      },
+      {
+        "name": "Twinkle Wall",
+        "params": {
+          "Mode": "Twinkle",
+          "Twinkle": 0.6
+        }
+      },
+      {
+        "name": "Fade Cycle",
+        "params": {
+          "Mode": "Fade Cycle",
+          "Fade": 0.6
+        }
+      },
+      {
+        "name": "Perspective Scroll",
+        "params": {
+          "Projection": "Perspective",
+          "Scroll X": 0.6,
+          "Field of View": 0.5,
+          "Camera Yaw": 0.62
+        }
+      },
+      {
+        "name": "Engraved Wall",
+        "params": {
+          "Edge Treatment": "Burin (engraved)",
+          "Edge Applies To": "Whole wall"
+        }
+      },
+      {
+        "name": "Sponsor Board",
+        "params": {
+          "Hero Block": "Top",
+          "Hero Columns": 2.0,
+          "Hero Rows": 1.0,
+          "Show Grid": true,
+          "Cell Fill": "Solid Colour"
+        }
+      },
+      {
+        "name": "Walking Logos",
+        "params": {
+          "Logo Walk": "Up",
+          "Walk Rate": 0.4
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "SW Gridiron": {
+    "uid": "GR01",
+    "kind": "source",
+    "harvested_from": "Arena 7.29.0",
+    "params": [
+      {
+        "name": "Logos",
+        "type": "unsupported",
+        "valuetype": "ParamFile"
+      },
+      {
+        "name": "Columns",
+        "type": "range",
+        "min": 1.0,
+        "max": 32.0,
+        "default": 6.0
+      },
+      {
+        "name": "Rows",
+        "type": "range",
+        "min": 1.0,
+        "max": 32.0,
+        "default": 4.0
+      },
+      {
+        "name": "Fit",
+        "type": "choice",
+        "options": [
+          "Fit",
+          "Fill",
+          "Trim margins",
+          "Stretch"
+        ],
+        "default": "Fit",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Cell Padding",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.11999999731779099
+      },
+      {
+        "name": "Show Grid",
+        "type": "bool",
+        "default": false
+      },
+      {
+        "name": "Grid Width",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.10000000149011612
+      },
+      {
+        "name": "Grid Red",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+      },
+      {
+        "name": "Grid Green",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+      },
+      {
+        "name": "Grid Blue",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+      },
+      {
+        "name": "Seed",
+        "type": "range",
+        "min": 0.0,
+        "max": 9999.0,
+        "default": 1.0
+      },
+      {
+        "name": "Vary Neighbours",
+        "type": "bool",
+        "default": true
+      },
+      {
+        "name": "Respect Aspect",
+        "type": "bool",
+        "default": true
+      },
+      {
+        "name": "Equal Airtime",
+        "type": "bool",
+        "default": true
+      },
+      {
+        "name": "Hero Block",
+        "type": "choice",
+        "options": [
+          "Off",
+          "Top",
+          "Middle",
+          "Bottom"
+        ],
+        "default": "Off",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Hero Columns",
+        "type": "range",
+        "min": 1.0,
+        "max": 32.0,
+        "default": 2.0
+      },
+      {
+        "name": "Hero Rows",
+        "type": "range",
+        "min": 1.0,
+        "max": 32.0,
+        "default": 1.0
+      },
+      {
+        "name": "Hero Logo",
+        "type": "range",
+        "min": 0.0,
+        "max": 255.0,
+        "default": 0.0
+      },
+      {
+        "name": "Mode",
+        "type": "choice",
+        "options": [
+          "Static",
+          "Slot Machine",
+          "Rubik",
+          "Twinkle",
+          "Fade Cycle"
+        ],
+        "default": "Static",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Speed",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Scroll X",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Scroll Y",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Grid Rotation",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5
+      },
+      {
+        "name": "Logo Walk",
+        "type": "choice",
+        "options": [
+          "Off",
+          "Up",
+          "Down",
+          "Left",
+          "Right"
+        ],
+        "default": "Off",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Walk Rate",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.25
+      },
+      {
+        "name": "Twinkle",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+      },
+      {
+        "name": "Fade",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+      },
+      {
+        "name": "Projection",
+        "type": "choice",
+        "options": [
+          "Flat",
+          "Perspective"
+        ],
+        "default": "Flat",
+        "values": [
+          0.0,
+          1.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Field of View",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.4000000059604645
+      },
+      {
+        "name": "Camera Yaw",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5600000023841858
+      },
+      {
+        "name": "Camera Pitch",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.5600000023841858
+      },
+      {
+        "name": "Edge Treatment",
+        "type": "choice",
+        "options": [
+          "Off",
+          "Burin (engraved)",
+          "Nib (inked)",
+          "Vectrix (traced)"
+        ],
+        "default": "Off",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Edge Applies To",
+        "type": "choice",
+        "options": [
+          "Whole wall",
+          "Every logo",
+          "Hero only",
+          "All but hero"
+        ],
+        "default": "Whole wall",
+        "values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Edge Amount",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+      },
+      {
+        "name": "Edge Threshold",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.3499999940395355
+      },
+      {
+        "name": "Cell Fill",
+        "type": "choice",
+        "options": [
+          "Off",
+          "Solid Colour",
+          "Cube Faces"
+        ],
+        "default": "Off",
+        "values": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "default_value": 0.0
+      },
+      {
+        "name": "Fill Red",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.10000000149011612
+      },
+      {
+        "name": "Fill Green",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.10000000149011612
+      },
+      {
+        "name": "Fill Blue",
+        "type": "range",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.10000000149011612
+      }
+    ]
+  }
+}

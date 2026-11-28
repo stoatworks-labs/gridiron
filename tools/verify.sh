@@ -247,6 +247,25 @@ if [ "$(uname)" = "Darwin" ] && [ -d "$BUNDLE" ]; then
 fi
 
 printf '\n'
+# ---------------------------------------------------------------------------
+# Resolume's own preset menu.
+#
+# presets/arena.json is written by hand (there is no Presets.h), and the XML CMake compiles in is built from presets/arena.json by
+# stoatworks-backend/resolume-presets. It must be current. The kit lives outside this repo,
+# so a machine without the backend checkout skips that half.
+# ---------------------------------------------------------------------------
+step "Arena presets"
+KIT="${ARENA_PRESETS_KIT:-$HOME/Projects/infrastructure/stoatworks-backend/resolume-presets/arena_presets.py}"
+if [ -f "$KIT" ]; then
+	if python3 "$KIT" build . --check >/dev/null; then
+		pass "presets/arena/**.xml agrees with presets/arena.json"
+	else
+		fail "presets/arena/**.xml is stale: run $KIT build ."
+	fi
+else
+	printf '   \033[33mskip\033[0m the XML: no preset kit at %s (set ARENA_PRESETS_KIT)\n' "$KIT"
+fi
+
 if [ "$failures" -eq 0 ]; then
 	printf '\033[32mall checks passed\033[0m\n'
 else
