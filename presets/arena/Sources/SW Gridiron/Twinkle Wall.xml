@@ -5,28 +5,8 @@
   <VideoSource storage="0" name="VideoSource" type="GeneratorVideoSource">
     <RenderPass name="SW Gridiron" type="FFGLGenerator" uniqueTypeId="GR01" uniqueId="1159022913676" baseType="Generator">
       <Params name="Params">
-        <ParamRange name="Columns" T="DOUBLE" default="6" value="6">
-          <PhaseSourceStatic name="PhaseSourceStatic"/>
-        </ParamRange>
-        <ParamRange name="Rows" T="DOUBLE" default="4" value="4">
-          <PhaseSourceStatic name="PhaseSourceStatic"/>
-        </ParamRange>
-        <ParamChoice name="Fit" T="FLOAT" default="0" value="0" storeChoices="0"/>
-        <ParamRange name="Cell Padding" T="DOUBLE" default="0.11999999731779099" value="0.11999999731779099">
-          <PhaseSourceStatic name="PhaseSourceStatic"/>
-        </ParamRange>
         <Param name="Show Grid" T="BOOL" default="0" value="0"/>
         <ParamRange name="Grid Width" T="DOUBLE" default="0.10000000149011612" value="0.10000000149011612">
-          <PhaseSourceStatic name="PhaseSourceStatic"/>
-        </ParamRange>
-        <Param name="Vary Neighbours" T="BOOL" default="1" value="1"/>
-        <Param name="Respect Aspect" T="BOOL" default="1" value="1"/>
-        <Param name="Equal Airtime" T="BOOL" default="1" value="1"/>
-        <ParamChoice name="Hero Block" T="FLOAT" default="0" value="0" storeChoices="0"/>
-        <ParamRange name="Hero Columns" T="DOUBLE" default="2" value="2">
-          <PhaseSourceStatic name="PhaseSourceStatic"/>
-        </ParamRange>
-        <ParamRange name="Hero Rows" T="DOUBLE" default="1" value="1">
           <PhaseSourceStatic name="PhaseSourceStatic"/>
         </ParamRange>
         <ParamChoice name="Mode" T="FLOAT" default="0" value="3" storeChoices="0"/>

@@ -8,7 +8,7 @@ list of fleet traps this plugin is known to be walking into.
 
 ## Status
 
-v0.2.4 is the current release (v0.1.0, the first, was **released** on
+v0.2.5 is the current release (v0.1.0, the first, was **released** on
 2026-08-24), and it is in other people's hands. Builds on macOS; `ctest` runs
 four suites and `oxbow selftest` confirms the bundle registers, instantiates and
 renders. Windows is built by CI only, never locally, and outside users run it in

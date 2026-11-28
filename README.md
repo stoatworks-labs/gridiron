@@ -165,6 +165,41 @@ Per-logo is the reason these are built in rather than left to the Resolume
 chain: hero solid, everything else line art, isn't something you can get by
 stacking a plugin on top.
 
+## Presets
+
+Gridiron has no Preset control. From v0.2.5 it has eight presets in
+**Resolume's own preset menu** (the dropdown at the top of the source's panel),
+and only there:
+
+| Preset | What it is |
+| --- | --- |
+| **Slot Machine** | Every column a reel, at the default speed. |
+| **Rubik Cube** | The wall on a turning cube, in perspective, the camera turned a little further off square than the default. |
+| **Twinkle Wall** | Every cell at its own point between full brightness and black. |
+| **Fade Cycle** | Cells fading out and in, changing logo while they're dark. |
+| **Perspective Scroll** | The flat wall in perspective, scrolling sideways. |
+| **Engraved Wall** | The whole wall as a Burin engraving. |
+| **Gridded Board** | A still wall with the grid lines on and a solid fill behind every cell. |
+| **Walking Logos** | The logos walking up through cells that stay put. |
+
+There's nothing to install: the first time Arena or Avenue loads gridiron, it
+writes them into `Documents/Resolume Arena/Presets/Sources/SW Gridiron/`
+(Avenue's own folder in Avenue) before Resolume reads that folder, so they're
+there on the first launch. Loaded anywhere but Resolume, it writes nothing.
+
+They leave the wall's content and layout alone: the Logos folder, Seed, the
+grid and fill colours (Grid Red, Green and Blue, Fill Red, Green and Blue),
+Columns, Rows, Fit, Cell Padding, the fairness rules (Vary Neighbours, Respect
+Aspect, Equal Airtime) and the hero block (Hero Block, Hero Columns, Hero Rows,
+Hero Logo). So a preset changes how the wall moves and looks without changing
+whose logos are on it, how many cells there are, who gets the hero spot or the
+brand colours. Everything else a preset doesn't name goes back to its
+default.
+
+Gridiron only replaces a preset it wrote and you haven't changed: edit one and
+yours stays, delete one and it stays gone. Delete the folder to get them all
+back, or set `STOATWORKS_ARENA_PRESETS=off` to stop it writing anything.
+
 ## Browser demo
 
 **<https://gridiron-demo.stoatworks-labs.com/>** runs the wall shader and the
@@ -219,7 +254,7 @@ filing a bug, this is the single most useful thing to attach.
 
 ## Status
 
-**v0.2.4 released, and being run in Resolume by other people.** The first
+**v0.2.5 released, and being run in Resolume by other people.** The first
 field report was a Windows-only one (a black wall from a stale GL error read
 as a refused upload, and a whole-grid scroll that slid off frame and never
 wrapped), and both are fixed in v0.1.2, which also made the plugin write the
@@ -259,6 +294,13 @@ turned up five bugs in the plugin itself:
   samples everywhere now and throws away what falls outside.
 
 Each has a check in the harness that fails on the old code.
+
+**From v0.2.5, presets in Resolume's own menu** (see [Presets](#presets)).
+Checked in Resolume Arena 7.29 on macOS: all eight are listed, and applying
+each one gives exactly the values it asks for (`arena_presets.py check`). That
+check sets values and reads them back. Nobody has looked at them in Arena with
+a real logo folder loaded. `tools/verify.sh` checks that the XML compiled into
+the plugin still agrees with `presets/arena.json`.
 
 What no harness here can tell you is how it behaves in a real composition on
 real hardware, and the pixel-level suite is macOS-only, so on Windows that

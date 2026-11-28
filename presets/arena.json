@@ -11,7 +11,17 @@
       "Grid Blue",
       "Fill Red",
       "Fill Green",
-      "Fill Blue"
+      "Fill Blue",
+      "Columns",
+      "Rows",
+      "Fit",
+      "Cell Padding",
+      "Vary Neighbours",
+      "Respect Aspect",
+      "Equal Airtime",
+      "Hero Block",
+      "Hero Columns",
+      "Hero Rows"
     ],
     "presets": [
       {
@@ -61,12 +71,11 @@
         }
       },
       {
-        "name": "Sponsor Board",
+        "name": "Gridded Board",
         "params": {
-          "Hero Block": "Top",
-          "Hero Columns": 2.0,
-          "Hero Rows": 1.0,
+          "Mode": "Static",
           "Show Grid": true,
+          "Grid Width": 0.5,
           "Cell Fill": "Solid Colour"
         }
       },
