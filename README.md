@@ -34,14 +34,14 @@ page says it doesn't reproduce.
 
 ## Download
 
-**[v0.2.4](https://github.com/stoatworks-labs/gridiron/releases/tag/v0.2.4)** — prebuilt for macOS and Windows. Pick your platform:
+**[v0.2.5](https://github.com/stoatworks-labs/gridiron/releases/tag/v0.2.5)** — prebuilt for macOS and Windows. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`gridiron-0.2.4-macos-universal.dmg`](https://github.com/stoatworks-labs/gridiron/releases/download/v0.2.4/gridiron-0.2.4-macos-universal.dmg) | 2.2 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`gridiron-0.2.5-macos-universal.dmg`](https://github.com/stoatworks-labs/gridiron/releases/download/v0.2.5/gridiron-0.2.5-macos-universal.dmg) | 2.3 MB |
 | Universal (Apple Silicon + Intel) · .zip archive | [`gridiron-macos-universal.zip`](https://github.com/stoatworks-labs/gridiron/releases/latest/download/gridiron-macos-universal.zip) | 2.2 MB |
 
 </details>
@@ -51,7 +51,7 @@ page says it doesn't reproduce.
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`gridiron-0.2.4-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/gridiron/releases/download/v0.2.4/gridiron-0.2.4-windows-x86_64-setup.exe) | 2.1 MB |
+| x64 · .exe installer | [`gridiron-0.2.5-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/gridiron/releases/download/v0.2.5/gridiron-0.2.5-windows-x86_64-setup.exe) | 2.1 MB |
 | x64 · .zip archive | [`gridiron-windows-x86_64.zip`](https://github.com/stoatworks-labs/gridiron/releases/latest/download/gridiron-windows-x86_64.zip) | 2.0 MB |
 
 </details>
